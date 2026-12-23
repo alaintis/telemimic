@@ -15,6 +15,7 @@
 
 - [How it works](#how-it-works)
 - [Quick start](#quick-start)
+- [Useful advice](#useful-advice)
 - [Released policies](#released-policies)
 - [Training](#training)
 - [Repository layout](#repository-layout)
@@ -72,6 +73,12 @@ This checks the two full-body-only actors and compiles the G1 model on the CPU.
 ```sh
 PYTHONPATH=src uv run --no-project --python 3.12 --with numpy --with mujoco --with onnxruntime python tools/check_g1.py
 ```
+
+## Useful advice
+
+**Connect the PICO directly to a hotspot on the G1.** When the policy runs on the robot’s onboard computer, let the G1 host the Wi-Fi network itself. Tracking data then goes straight from the headset to the robot, without the building’s Wi-Fi or a router in between. An additional Wi-Fi adapter with an external antenna on the robot can host the hotspot, while the built-in Wi-Fi stays free for SSH.
+
+[Hotspot setup, antenna placement and link test](docs/teleoperation.md#useful-advice)
 
 ## Released policies
 

@@ -31,6 +31,40 @@ Press **A+X** again to hold the current pose. The robot also holds its pose when
 | `--scene` | MuJoCo scene. The index triggers close Dex3-1 hands if the scene includes them. The released scene has none. |
 | `--no-record` | Do not save the run. By default, runs are saved to `~/teleop-runs`. |
 
+## Useful advice
+
+### Connect the PICO directly to a hotspot on the G1
+
+When you run the policy on the robot’s onboard computer, let the G1 host its own Wi-Fi hotspot and connect the PICO to it. Tracking data then goes straight from the headset to the robot. It doesn’t depend on the building’s Wi-Fi, and no router or extra PC sits in between.
+
+```mermaid
+flowchart LR
+    P["PICO headset"] -->|"G1 hotspot"| W["Wi-Fi adapter and antenna on the G1"]
+    W --> O["Onboard computer: XRoboToolkit service and policy"]
+```
+
+**Add a second Wi-Fi adapter.** A USB adapter with an external antenna can host the hotspot while the built-in Wi-Fi stays free for SSH and internet access.
+
+- Choose an adapter whose Linux driver supports access point mode. `iw list` shows `AP` under “Supported interface modes”.
+- Prefer 5 GHz. The 2.4 GHz band is often crowded, and Bluetooth uses it too.
+- Mount the antenna high and away from metal parts, so the robot’s body doesn’t block the signal. Secure the cable clear of every moving joint.
+
+**Set up the hotspot** on an onboard computer that uses NetworkManager. Replace `wlan1` with the name of the new adapter.
+
+```sh
+nmcli device status
+sudo nmcli device wifi hotspot ifname wlan1 con-name g1-teleop ssid g1-teleop band a
+sudo nmcli connection modify g1-teleop connection.autoconnect yes
+nmcli device wifi show-password ifname wlan1
+ip -4 addr show wlan1
+```
+
+The second command creates the hotspot with a random password, and the third starts it again after every reboot. The last two show the password and the robot’s address. Connect the PICO to the hotspot, then enter that address as the PC service address in XRoboToolkit.
+
+If the hotspot doesn’t start on 5 GHz, check that the adapter’s Wi-Fi country setting is correct and allows it, or use `band bg` for 2.4 GHz.
+
+**Test the link before you follow live motion.** Keep the robot supported, walk through the whole area you plan to use and turn your back to the robot. If tracking drops out, move the antenna or stay closer.
+
 ## How it fits together
 
 ```mermaid
