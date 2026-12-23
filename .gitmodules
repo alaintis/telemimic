@@ -1,0 +1,3 @@
+[submodule "retarget/soma-retargeter"]
+	path = retarget/soma-retargeter
+	url = https://github.com/NVIDIA/soma-retargeter.git

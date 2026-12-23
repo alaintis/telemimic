@@ -1,0 +1,1038 @@
+{
+  "robot": "g1",
+  "split": "test",
+  "count": 256,
+  "population": 17292,
+  "protocol": "round_robin_category_sha256_teleop-smpl-final-v1",
+  "sources": {
+    "human": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+    "g1": "2f59b2077b9da34dd4e43618e705c7cb962c9a66",
+    "v1": "8ddd1b4ad230559e353ca12360ffbb73b8d5b523"
+  },
+  "clips": [
+    {
+      "clip": "don_t_know_no_hands_002__A236",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "dusting_hands_002__A140_M",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_270_R_001__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "krakowiak_R_001__A347",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "drinking_wall_leaning_mug_360_R_003__A285_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "read_newspaper_standing_R_001__A457_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "crouch_operating_cupboard_low_out_R_001__A297",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "dandle_baby_standing_R_003__A297_M",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_ff_000_pull_back_leash_R_002__A492",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_002__A166",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "low_lever_switch_down_001__A487_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "idle_crawl_stop_001__A217_M",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_high_R_001__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "big_light_one_hand_front_high_to_right_side_high_R_001__A524",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "h_b_w_stand_270_stop_003__A344",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "dancing_routine_2_002__A064",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_backward_stop_003__A028",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_torso_jog_ff_stop_360_R_001__A217_M",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "neutral_dancecard_go_turn_jog_001__A534",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_on_50cm_002__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "reaching_down_R_002__A118",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "false_fish_bite_R_001__A502_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "threatening_R_002__A103",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "listening_R_001__A118_M",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_315_R_001__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_basic_turn_v1_180_R_loop_001__A324_M",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "cigarette_pick_up_R_002__A457",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "feeding_birds_start_R_002__A457",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "pounding_meat_R_004__A297",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_violin_R_001__A356_M",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "turn_walk_big_dog_ff_270_R_002__A492",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_002__A188_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "high_small_crank_ccw_001__A487_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_stop_315_R_002__A231_M",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_high_walk_ff_start_180_R_001__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "side_lift_360_R_002__A344_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "crouch_ff_start_360_R_001__A196_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "reach_jump_R_004__A054",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "idle_right_to_idle_001__A068",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_R_leg_jog_ff_loop_360_R_001__A231_M",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "dancecards1_CD_injured_R_leg_001__A006_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "faint_stand_up_lying_R_001__A492",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "neutral_stoop_down_R_002__A118",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_2_003__A064_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "clap_enthusiastic_001__A406_M",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "lamenting_003__A140",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_000_R_002__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_basic_padeburee_270_R_loop_001__A324",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "drinking_standing_mug_R_003__A285_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "feeding_birds_stop_R_001__A457_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "operating_fridge_mid_in_R_001__A297_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_transverse_flute_R_001__A297",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_ff_315_pull_leash_R_001__A492",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_003__A140",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "body_search_006__A068_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_start_315_001__A131_M",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_mid_walk_ff_start_180_R_002__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "big_heavy_one_hand_behind_low_to_behind_low_R_001__A524",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "crouch_ff_start_180_R_003__A195_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_start_180_R_003__A128",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_arc_cw_loop_001__A064_M",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "hurry_idle_right_R_001__A347",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "point_dir_horizontal_right_hand_head_180_R_jog_ff_start_225_R_wave_right_hand_180_R_001__A492_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "faint_stand_up_lying_side_R_001__A492_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "reaching_up_R_002__A068_M",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_4_002__A068_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "greetings_hat_R_001__A166",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "step_in_shit_R_002__A166",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_180_R_001__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_vouge_picking_you_180_R_loop_fast_003__A324_M",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "zippo_light_cigarette_loop_R_002__A457_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_walk_in_crowd_001__A423",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "operating_fridge_high_out_R_002__A297_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_violin_R_001__A298",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_ff_090_pull_leash_R_001__A492",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_003__A140_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "looking_around_horizontally_004__A064",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_start_360_001__A131_M",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_high_R_001__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "medium_heavy_one_hand_front_low_to_behind_low_R_001__A522_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "crouch_ff_stop_270_002__A149_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jump_ff_180_R_003__A356",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_arc_cw_loop_003__A064",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "neutral_idle_loop_001__A081",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "neutral_dancecard_go_turn_jog_002__A534_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_off_front_50cm_R_002__A416",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "reaching_up_R_002__A051",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "exercise_1_002__A051_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "don_t_know_2_002__A051_M",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "itching_left_arm_R_003__A068_M",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_090_R_001__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_hiphop_bart_simpson_R_loop_001__A324",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eating_apple_R_001__A188_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_waiting_at_crossroad_look_at_light_R_001__A423",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "crouch_operating_cupboard_mid_out_R_002__A298_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_violin_R_001__A297_M",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_big_dog_ff_180_loop_R_001__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_004__A188",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "mid_button_over_push_001__A487",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_start_225_R_002__A217",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_low_walk_ff_stop_270_R_001__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "medium_heavy_two_hands_behind_high_to_behind_medium_R_001__A522",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "mohak_turn_360_005__A128_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_loop_180_R_002__A371",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "jog_sideway_right_loop_002__A028",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_R_leg_idle_to_idle_right_001__A171",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "point_dir_horizontal_right_hand_head_180_R_jog_ff_start_225_R_wave_right_hand_180_R_001__A492",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "faint_R_001__A457",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "reaching_far_R_001__A051_M",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_V002_002__A236",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "don_t_know_2_003__A120",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "itching_right_calf_R_002__A118",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_180_R_001__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_vouge_give_them_a_run_270_R_002__A324_M",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eating_apple_R_003__A188",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_passing_out_flyers_R_001__A423_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "heavy_item_cupboard_high_out_R_002__A298",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_transverse_flute_R_003__A285",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_ff_000_pull_leash_R_002__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_004__A188_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "looking_around_up_001__A064_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "turn_crawl_270_005__A131",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_low_walk_ff_loop_360_R_001__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "chainsaw_cutting_tree_vertical_R_001__A298_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "jog_in_place_increasing_speed_back_up_squat_R_001__A492_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_loop_180_R_005__A054_M",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_ff_loop_225_007__A068_M",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_torso_walk_ff_loop_360_R_002__A217",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "neutral_dancecard_turn_go_walk_002__A534_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_off_front_50cm_001__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "neutral_throw_ball_R_001__A100",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_4_002__A051_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "don_t_know_004__A054",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "itching_left_forearm_R_001__A123",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_high_R_001__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "krakowiak_R_002__A118_M",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eat_icecream_standing_R_001__A457",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_waiting_at_crossroad_idle_001__A423",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "crouch_operating_cupboard_mid_out_R_003__A298_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_recorder_R_003__A297",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "clean_up_after_dog_R_001__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_003__A166",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "looking_around_horizontally_002__A118",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_stop_360_R_002__A217",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_270_low_R_001__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "big_heavy_two_hands_right_side_medium_to_right_side_low_R_001__A524",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "mohak_backward_start_001__A128_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "dancing_routine_2_002__A083_M",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_arc_cw_loop_R_wave_right_hand_270_R_turn_walk_270_R_002__A492",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_R_leg_jog_ff_loop_180_R_003__A231",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "neutral_dancecard_go_turn_jog_001__A534_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_off_50cm_003__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "inj_torso_stoop_down_R_max_001__A081",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "jumping_rope_001__A188_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "clap_enthusiastic_004__A123",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "sweep_floor_side_walk_R_002__A297_M",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_000_R_002__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "lasso_dance_R_002__A100",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "injured_torso_drinking_standing_mug_R_001__A231_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_walk_in_crowd_001__A423_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "operating_fridge_low_in_R_002__A298",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "cellphone_typing_sequence_two_hands_R_001__A423",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_ff_045_pull_leash_R_001__A492",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_002__A188",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "looking_around_up_002__A054",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_loop_270_002__A131",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_low_R_002__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "small_heavy_two_hands_front_low_to_front_medium_R_001__A522",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "crouch_ff_loop_225_002__A146_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "high_jump_R_001__A373",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "idle_loop_002__A256",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "inj_right_leg_idle_loop_max_001__A103",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "walk_ff_loop_180_R_turn_walk_360_R_jog_arc_cw_loop_R_002__A487_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_off_50cm_003__A416",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "inj_torso_stoop_down_R_001__A103",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_1_003__A054",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "clap_enthusiastic_001__A100",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "praying_002__A236",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_225_R_001__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_latino_kick_kick_padeburee_doubled_R_002__A324_M",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eating_apple_R_002__A188",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "feeding_birds_start_R_001__A457",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "pounding_meat_R_004__A298_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_transverse_flute_R_004__A285_M",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_the_dog_turn_270_R_001__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_001__A166_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "looking_around_horizontally_001__A406_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "idle_crawl_start_001__A217",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_high_walk_ff_start_360_R_002__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "chainsaw_cutting_tree_vertical_R_102__A297_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "turn_crouch_270_001__A146_M",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_stop_180_R_003__A064_M",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_arc_cw_start_002__A051",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "Trusting_walk_forward_006__A057_M",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "wave_right_hand_270_R_jog_ff_start_270_R_point_dir_horizontal_right_hand_head_360_R_003__A492",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "flip_360_011__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "neutral_throw_ball_R_002__A100",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_4_001__A064_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "greetings_hat_R_002__A188",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "wiping_shoes_R_002__A118",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_270_R_001__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_latino_latino_sequence_R_001__A324",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "drinking_wall_leaning_mug_090_R_001__A285_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "steet_taxi_wave_001__A423",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "looting_cupboard_high_R_001__A285_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_recorder_R_002__A298",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_big_dog_ff_180_stop_R_001__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_002__A140",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "pocket_searching_002__A236",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "idle_crawl_loop_001__A217_M",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_low_walk_ff_start_270_R_001__A502",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "medium_big_light_two_hands_front_high_to_behind_high_R_001__A524_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "turn_crouch_360_002__A146",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_stop_180_R_004__A064",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "turn_jog_360_R_003__A256",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_torso_walk_ff_stop_315_R_004__A231",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "walk_ff_start_360_R_turn_walk_360_R_jog_ff_stop_315_R_001__A492_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_on_50cm_R_003__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "Relaxed_stoop_down_001__A057",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "body_stretch_2_002__A064_M",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "greetings_hat_R_003__A188",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "itching_head_R_003__A051_M",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_360_R_001__A457_M",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_latino_jive_sequence_R_101__A324",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eating_apple_R_001__A188",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "steet_taxi_wave_001__A423_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "cutting_bread_R_002__A298_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "playing_recorder_R_003__A285",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_big_dog_ff_315_loop_R_002__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_002__A140_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "lift_crate_turn_360_002__A140_M",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "crawl_ff_start_180_R_003__A128",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_low_walk_ff_loop_270_R_001__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "small_heavy_two_hands_pick_up_front_high_R_001__A522_M",
+      "category": "Interactions/Object Manipulation"
+    },
+    {
+      "clip": "mohak_backward_stop_004__A128",
+      "category": "Locomotion/Advanced Locomotion"
+    },
+    {
+      "clip": "jog_ff_stop_180_R_002__A217_M",
+      "category": "Locomotion/Baseline"
+    },
+    {
+      "clip": "walk_ff_loop_315_R_001__A236_M",
+      "category": "Locomotion/Basic Locomotion Neutral"
+    },
+    {
+      "clip": "injured_R_leg_walk_ff_loop_225_003__A171",
+      "category": "Locomotion/Basic Locomotion Styles"
+    },
+    {
+      "clip": "neutral_dancecard_strafing_walk_007__A534_M",
+      "category": "Locomotion/Complex Actions"
+    },
+    {
+      "clip": "jump_off_front_50cm_R_001__A416_M",
+      "category": "Locomotion/Stunts"
+    },
+    {
+      "clip": "reaching_up_R_003__A100",
+      "category": "Other/Other"
+    },
+    {
+      "clip": "jumping_rope_003__A236",
+      "category": "Sport/Sports"
+    },
+    {
+      "clip": "greetings_hat_R_002__A411",
+      "category": "Communication/Communication"
+    },
+    {
+      "clip": "kick_back_001__A492",
+      "category": "Communication/Gestures"
+    },
+    {
+      "clip": "point_laugh_head_arm_high_R_001__A457",
+      "category": "Communication/Looking and Pointing"
+    },
+    {
+      "clip": "dance_vouge_dancehall_open_close_270_R_004__A324",
+      "category": "Dances/Dancing"
+    },
+    {
+      "clip": "eating_apple_R_002__A103_M",
+      "category": "Everyday/Consuming"
+    },
+    {
+      "clip": "street_waiting_at_crossroad_idle_001__A423_M",
+      "category": "Everyday/Environments"
+    },
+    {
+      "clip": "heavy_item_cupboard_high_out_R_003__A298_M",
+      "category": "Everyday/Household"
+    },
+    {
+      "clip": "sewers_phone_drop_R_001__A457",
+      "category": "Everyday/Object Interaction"
+    },
+    {
+      "clip": "walk_big_dog_ff_315_start_R_001__A492_M",
+      "category": "Everyday/Unusual Locomotion"
+    },
+    {
+      "clip": "idle_right_to_spelling_idle_003__A166_M",
+      "category": "Gaming/Magic"
+    },
+    {
+      "clip": "object_looking_at_R_003__A411",
+      "category": "Gaming/Object Interaction"
+    },
+    {
+      "clip": "idle_crawl_start_004__A128",
+      "category": "Gaming/Unusual Locomotion"
+    },
+    {
+      "clip": "watering_plants_mid_walk_ff_loop_270_R_001__A502_M",
+      "category": "Interactions/Object Interaction"
+    },
+    {
+      "clip": "sweep_floor_front_R_003__A297",
+      "category": "Interactions/Object Manipulation"
+    }
+  ]
+}

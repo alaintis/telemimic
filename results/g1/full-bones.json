@@ -1,0 +1,81 @@
+{
+  "benchmark": "Independently reconstructed and paired BONES-SEED flat-ground motions",
+  "n_motions": 129484,
+  "n_failed": {
+    "sonic": 506,
+    "full_body": 246,
+    "three_point": 284
+  },
+  "clip_id_sha256": "2c641946eee871a62ed1b32b230be87418aa2ca0db64bce2151708a295446e2d",
+  "per_clip_file": "full-bones-clips.csv.gz",
+  "per_clip_sha256": "cebed9d05e7b3450127c4f4cc2ff69968bc2abf983042e0d182af862fdde0ed8",
+  "data": {
+    "telemimic_split_counts": {
+      "train": 100534,
+      "validation": 11924,
+      "test": 17026
+    },
+    "reconstructed_clips": 129491,
+    "unpaired_human_references": [
+      "kneeling_loop_002__A098_M",
+      "neutral_button press_001__A543",
+      "neutral_button press_001__A543_M",
+      "neutral_button press_001__A544",
+      "neutral_button press_001__A544_M",
+      "neutral_button press_001__A545",
+      "neutral_button press_001__A545_M"
+    ],
+    "original_bones_g1_revision": "2f59b2077b9da34dd4e43618e705c7cb962c9a66",
+    "human_smpl_revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+    "provenance": "Use the released per-clip list (which already has kinematic feasibility filtering), apply the pinned name_filter, then intersect with the paired human/G1 data manifest.",
+    "reconstruction": "https://github.com/CuboiLeo/SuperMimic-Reproduced/releases/tag/e8-boneseed-100k",
+    "source_asset": "e8_boneseed_benchmark_full.json.gz",
+    "source_asset_sha256": "e2350653046deea08a2bad8eef741f8e168f5ff3bfa249edee8a9360016c0f7a",
+    "name_filter": "https://github.com/CuboiLeo/SuperMimic-Reproduced/blob/3602aed6a397b3202ac052d688d47300f443a3ea/scripts/data/filter_bones_seed.py"
+  },
+  "policies": {
+    "telemimic": {
+      "iteration": 28828,
+      "checkpoint_sha256": "e98e0f6b97754bbb4ff43d35e9f71116e67c8d978402e30016d7be1a400b472d",
+      "modes": [
+        "smpl",
+        "teleop_3pt"
+      ],
+      "drive_profile": "baseline"
+    },
+    "sonic": {
+      "policy": "Original released NVIDIA GEAR-SONIC G1 tracker",
+      "repo": "nvidia/GEAR-SONIC",
+      "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+      "mode": "g1",
+      "drive_profile": "sonic",
+      "encoder_sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+      "decoder_sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed"
+    }
+  },
+  "sonic_batch_validation": {
+    "earlier_128_validation_clips": {
+      "clips": 128,
+      "matching_outcomes": 128,
+      "maximum_difference_in_termination_steps": 0
+    },
+    "six_failures_and_six_completions_from_the_full_run": {
+      "clips": 12,
+      "matching_outcomes": 12,
+      "maximum_difference_in_termination_steps": 1
+    }
+  },
+  "protocol": {
+    "rollouts_per_clip_per_policy_mode": 1,
+    "robot": "g1",
+    "initialization": "first reference state",
+    "foot_friction": 1,
+    "observation_noise": false,
+    "domain_randomization": false,
+    "control_hz": 50,
+    "physics_hz": 200,
+    "seed": 0,
+    "failure": "Either absolute pelvis height error >0.25 m or absolute error in the vertical component of pelvis-frame gravity direction >0.8.",
+    "simulator": "MuJoCo Warp 3.11.0 / mjlab 1.6.0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "stage": "2a",
+  "coverage": 101931,
+  "file": "candidate-00010659.pt",
+  "iteration": 10659,
+  "norm_return": 0.8441535234451294,
+  "n_failed": 8,
+  "candidates": [
+    {
+      "file": "candidate-00010320.pt",
+      "iteration": 10320,
+      "norm_return": 0.8427687287330627,
+      "n_failed": 8
+    },
+    {
+      "file": "candidate-00010659.pt",
+      "iteration": 10659,
+      "norm_return": 0.8441535234451294,
+      "n_failed": 8
+    },
+    {
+      "file": "candidate-00011002.pt",
+      "iteration": 11002,
+      "norm_return": 0.8409292101860046,
+      "n_failed": 8
+    },
+    {
+      "file": "candidate-00011347.pt",
+      "iteration": 11347,
+      "norm_return": 0.8415507078170776,
+      "n_failed": 8
+    },
+    {
+      "file": "candidate-00011688.pt",
+      "iteration": 11688,
+      "norm_return": 0.8410584926605225,
+      "n_failed": 8
+    },
+    {
+      "file": "candidate-00011857.pt",
+      "iteration": 11857,
+      "norm_return": 0.8397365212440491,
+      "n_failed": 9
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "dataset": "BONES-SEED, TeleMimic validation panel",
+  "selection": {
+    "source": "full_upright/splits/g1/eval128",
+    "rule": "All clips whose IDs start with one of these prefixes, selected before evaluation.",
+    "prefixes": [
+      "body_stretch_",
+      "clap_",
+      "crouch_ff_",
+      "dance_",
+      "idle_loop_",
+      "jog_",
+      "turn_start_walk_",
+      "walk_ff_loop_"
+    ]
+  },
+  "protocol": {
+    "simulator": "InstantTrack MuJoCo Warp, g1, flat ground",
+    "control_hz": 50,
+    "physics_hz": 200,
+    "foot_friction": 1.0,
+    "domain_randomization": false,
+    "observation_noise": false,
+    "initialization": "first reference frame",
+    "rollouts_per_clip_per_policy": 1,
+    "seed": 0,
+    "failure_rule": "Absolute pelvis height error above 0.25 m or absolute difference in the vertical component of pelvis-frame gravity direction above 0.8."
+  },
+  "telemimic": {
+    "iteration": 28828,
+    "checkpoint_sha256": "e98e0f6b97754bbb4ff43d35e9f71116e67c8d978402e30016d7be1a400b472d",
+    "drive_profile": "baseline",
+    "inputs": {
+      "smpl": "Full-body human SMPL reference",
+      "teleop_3pt": "Reference-derived head and hand targets and leg-joint preview"
+    }
+  },
+  "sonic": {
+    "repository": "nvidia/GEAR-SONIC",
+    "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+    "encoder_sha256": "013ab0287236aa2721e13f1e936d699db982302d0de0bfcdae76d5c3245362d3",
+    "decoder_sha256": "c7241a123eaa36b5d64bad19540efde93cac1ad443bd4572fd12ca99898118ed",
+    "drive_profile": "sonic",
+    "input": "Original release G1 encoder, using retargeted robot joint positions, velocities and reference root orientation"
+  },
+  "n_motions": 28,
+  "failed_motions": {
+    "telemimic_smpl": [],
+    "telemimic_3pt": [],
+    "sonic_g1": []
+  },
+  "clips": {
+    "body_stretch_3_001__A097": {
+      "reference_steps": 332,
+      "sonic_steps": 332,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "body_stretch_3_003__A038": {
+      "reference_steps": 482,
+      "sonic_steps": 482,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "body_stretch_4_001__A038": {
+      "reference_steps": 587,
+      "sonic_steps": 587,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "clap_enthusiastic_001__A065_M": {
+      "reference_steps": 399,
+      "sonic_steps": 399,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "clap_enthusiastic_003__A070_M": {
+      "reference_steps": 408,
+      "sonic_steps": 408,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "clap_forced_003__A038_M": {
+      "reference_steps": 456,
+      "sonic_steps": 456,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "clap_forced_003__A067_M": {
+      "reference_steps": 595,
+      "sonic_steps": 595,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "crouch_ff_loop_225_103__A126": {
+      "reference_steps": 255,
+      "sonic_steps": 255,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "crouch_ff_start_315_R_003__A245": {
+      "reference_steps": 301,
+      "sonic_steps": 301,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "crouch_ff_stop_225_103__A126": {
+      "reference_steps": 355,
+      "sonic_steps": 355,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_hiphop_bart_simpson_directions_R_002__A311_M": {
+      "reference_steps": 327,
+      "sonic_steps": 327,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_hiphop_lock_step_R_loop_102__A323_M": {
+      "reference_steps": 691,
+      "sonic_steps": 691,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_hiphop_stick_n_roll_dancehall_R_loop_fast_002__A323_M": {
+      "reference_steps": 289,
+      "sonic_steps": 289,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_latino_salsa_step_4_direction_R_002__A311_M": {
+      "reference_steps": 442,
+      "sonic_steps": 442,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_latino_salsa_step_sides_R_001__A323": {
+      "reference_steps": 451,
+      "sonic_steps": 451,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_retro_clap_step_variation_R_fast_002__A311": {
+      "reference_steps": 227,
+      "sonic_steps": 227,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_vouge_dutty_wine_4_directions_R_001__A323": {
+      "reference_steps": 240,
+      "sonic_steps": 240,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "dance_vouge_side_side_walk_180_R_002__A323_M": {
+      "reference_steps": 572,
+      "sonic_steps": 572,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "idle_loop_003__A036": {
+      "reference_steps": 484,
+      "sonic_steps": 484,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_arc_cw_stop_R_slow_001__A447": {
+      "reference_steps": 344,
+      "sonic_steps": 344,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_backward_loop_003__A038": {
+      "reference_steps": 486,
+      "sonic_steps": 486,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_ff_loop_180_R_003__A301": {
+      "reference_steps": 150,
+      "sonic_steps": 150,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_ff_stop_180_R_001__A249": {
+      "reference_steps": 128,
+      "sonic_steps": 128,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_ff_stop_180_R_003__A281_M": {
+      "reference_steps": 178,
+      "sonic_steps": 178,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_forward_start_003__A038": {
+      "reference_steps": 313,
+      "sonic_steps": 313,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "jog_sideway_090_stop_003__A036_M": {
+      "reference_steps": 159,
+      "sonic_steps": 159,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "turn_start_walk_135_001__A036_M": {
+      "reference_steps": 227,
+      "sonic_steps": 227,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    },
+    "walk_ff_loop_225_007__A065_M": {
+      "reference_steps": 238,
+      "sonic_steps": 238,
+      "sonic_failed": false,
+      "telemimic_smpl_failed": false,
+      "telemimic_3pt_failed": false
+    }
+  }
+}

@@ -1,0 +1,670 @@
+{
+  "policy": "NVIDIA GEAR-SONIC original release",
+  "mode": "g1",
+  "revision": "6733128a3d8a523b1418b06bca3cdf61c8b0987f",
+  "n_motions": 128,
+  "n_failed": 8,
+  "failed": [
+    "ladder_jump_on_R_004__A300_M",
+    "ladder_jump_on_R_005__A300_M",
+    "ladder_slide_down_R_002__A300_M",
+    "ladder_slide_down_R_104__A301_M",
+    "ladder_slip_R_102__A301",
+    "ladder_slip_R_104__A301_M",
+    "neutral_dancecard_object_interact_003__A538_M",
+    "neutral_dancecard_object_interact_004__A538"
+  ],
+  "per_clip": {
+    "baby_full_diaper_turn_walk_ff_270_start_R_003__A460": {
+      "steps": 332,
+      "reference_steps": 332,
+      "failed": false
+    },
+    "baby_full_diaper_walk_ff_180_start_R_002__A460": {
+      "steps": 276,
+      "reference_steps": 276,
+      "failed": false
+    },
+    "baby_full_diaper_walk_ff_270_start_R_001__A460_M": {
+      "steps": 252,
+      "reference_steps": 252,
+      "failed": false
+    },
+    "baby_full_diaper_walk_ff_360_loop_R_001__A460_M": {
+      "steps": 284,
+      "reference_steps": 284,
+      "failed": false
+    },
+    "body_stretch_3_001__A097": {
+      "steps": 332,
+      "reference_steps": 332,
+      "failed": false
+    },
+    "body_stretch_3_002__A036": {
+      "steps": 227,
+      "reference_steps": 227,
+      "failed": false
+    },
+    "body_stretch_3_003__A038": {
+      "steps": 482,
+      "reference_steps": 482,
+      "failed": false
+    },
+    "body_stretch_4_001__A038": {
+      "steps": 587,
+      "reference_steps": 587,
+      "failed": false
+    },
+    "boss_dust_brushing_R_001__A070": {
+      "steps": 430,
+      "reference_steps": 430,
+      "failed": false
+    },
+    "bump_into_sb_excuse_walk_ff_360_R_003__A460_M": {
+      "steps": 560,
+      "reference_steps": 560,
+      "failed": false
+    },
+    "chainsaw_cutting_tree_vertical_R_003__A301_M": {
+      "steps": 875,
+      "reference_steps": 875,
+      "failed": false
+    },
+    "chainsaw_idle_R_003__A301": {
+      "steps": 1116,
+      "reference_steps": 1116,
+      "failed": false
+    },
+    "change_idle_crawl_to_idle_crawl_right_001__A126": {
+      "steps": 218,
+      "reference_steps": 218,
+      "failed": false
+    },
+    "clap_enthusiastic_001__A065_M": {
+      "steps": 399,
+      "reference_steps": 399,
+      "failed": false
+    },
+    "clap_enthusiastic_003__A070_M": {
+      "steps": 408,
+      "reference_steps": 408,
+      "failed": false
+    },
+    "clap_forced_003__A038_M": {
+      "steps": 456,
+      "reference_steps": 456,
+      "failed": false
+    },
+    "clap_forced_003__A067_M": {
+      "steps": 595,
+      "reference_steps": 595,
+      "failed": false
+    },
+    "confusion_004__A052_M": {
+      "steps": 350,
+      "reference_steps": 350,
+      "failed": false
+    },
+    "crawl_ff_start_180_R_002__A215_M": {
+      "steps": 457,
+      "reference_steps": 457,
+      "failed": false
+    },
+    "crawl_ff_stop_180_R_006__A215_M": {
+      "steps": 351,
+      "reference_steps": 351,
+      "failed": false
+    },
+    "crawl_ff_stop_270_R_003__A215": {
+      "steps": 734,
+      "reference_steps": 734,
+      "failed": false
+    },
+    "crawl_ff_stop_360_R_001__A215": {
+      "steps": 709,
+      "reference_steps": 709,
+      "failed": false
+    },
+    "crouch_ff_loop_225_103__A126": {
+      "steps": 255,
+      "reference_steps": 255,
+      "failed": false
+    },
+    "crouch_ff_start_315_R_003__A245": {
+      "steps": 301,
+      "reference_steps": 301,
+      "failed": false
+    },
+    "crouch_ff_stop_225_103__A126": {
+      "steps": 355,
+      "reference_steps": 355,
+      "failed": false
+    },
+    "crowd_cheer_001__A065": {
+      "steps": 695,
+      "reference_steps": 695,
+      "failed": false
+    },
+    "dance_hiphop_bart_simpson_directions_R_002__A311_M": {
+      "steps": 327,
+      "reference_steps": 327,
+      "failed": false
+    },
+    "dance_hiphop_lock_step_R_loop_102__A323_M": {
+      "steps": 691,
+      "reference_steps": 691,
+      "failed": false
+    },
+    "dance_hiphop_stick_n_roll_dancehall_R_loop_fast_002__A323_M": {
+      "steps": 289,
+      "reference_steps": 289,
+      "failed": false
+    },
+    "dance_latino_salsa_step_4_direction_R_002__A311_M": {
+      "steps": 442,
+      "reference_steps": 442,
+      "failed": false
+    },
+    "dance_latino_salsa_step_sides_R_001__A323": {
+      "steps": 451,
+      "reference_steps": 451,
+      "failed": false
+    },
+    "dance_retro_clap_step_variation_R_fast_002__A311": {
+      "steps": 227,
+      "reference_steps": 227,
+      "failed": false
+    },
+    "dance_vouge_dutty_wine_4_directions_R_001__A323": {
+      "steps": 240,
+      "reference_steps": 240,
+      "failed": false
+    },
+    "dance_vouge_side_side_walk_180_R_002__A323_M": {
+      "steps": 572,
+      "reference_steps": 572,
+      "failed": false
+    },
+    "dancecards1_CD_injured_L_leg_001__A008": {
+      "steps": 8978,
+      "reference_steps": 8978,
+      "failed": false
+    },
+    "dancecards1_CD_injured_R_leg_001__A008_M": {
+      "steps": 8887,
+      "reference_steps": 8887,
+      "failed": false
+    },
+    "dandle_baby_standing_R_002__A329_M": {
+      "steps": 667,
+      "reference_steps": 667,
+      "failed": false
+    },
+    "dandle_baby_walking_R_001__A329": {
+      "steps": 867,
+      "reference_steps": 867,
+      "failed": false
+    },
+    "don_t_know_001__A036_M": {
+      "steps": 361,
+      "reference_steps": 361,
+      "failed": false
+    },
+    "eating_apple_R_001__A184_M": {
+      "steps": 452,
+      "reference_steps": 452,
+      "failed": false
+    },
+    "eating_apple_R_001__A187_M": {
+      "steps": 554,
+      "reference_steps": 554,
+      "failed": false
+    },
+    "eating_apple_R_001__A276_M": {
+      "steps": 502,
+      "reference_steps": 502,
+      "failed": false
+    },
+    "eating_apple_R_003__A184": {
+      "steps": 544,
+      "reference_steps": 544,
+      "failed": false
+    },
+    "exercise_2_001__A070": {
+      "steps": 295,
+      "reference_steps": 295,
+      "failed": false
+    },
+    "faint_side_R_001__A472_M": {
+      "steps": 272,
+      "reference_steps": 272,
+      "failed": false
+    },
+    "faint_stand_up_lying_puke_walk_ff_180_R_001__A472_M": {
+      "steps": 805,
+      "reference_steps": 805,
+      "failed": false
+    },
+    "founding_lost_item_R_004__A460_M": {
+      "steps": 917,
+      "reference_steps": 917,
+      "failed": false
+    },
+    "greetings_hat_R_001__A141_M": {
+      "steps": 233,
+      "reference_steps": 233,
+      "failed": false
+    },
+    "h_b_w_stand_270_loop_003__A343": {
+      "steps": 403,
+      "reference_steps": 403,
+      "failed": false
+    },
+    "high_jump_R_001__A343": {
+      "steps": 122,
+      "reference_steps": 122,
+      "failed": false
+    },
+    "horse_riding_R_003__A097_M": {
+      "steps": 328,
+      "reference_steps": 328,
+      "failed": false
+    },
+    "i_got_this_003__A184": {
+      "steps": 137,
+      "reference_steps": 137,
+      "failed": false
+    },
+    "idle_crawl_loop_002__A215": {
+      "steps": 872,
+      "reference_steps": 872,
+      "failed": false
+    },
+    "idle_crawl_loop_002__A215_M": {
+      "steps": 872,
+      "reference_steps": 872,
+      "failed": false
+    },
+    "idle_crawl_right_to_idle_crawl_R_003__A215": {
+      "steps": 280,
+      "reference_steps": 280,
+      "failed": false
+    },
+    "idle_loop_003__A036": {
+      "steps": 484,
+      "reference_steps": 484,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_001__A136_M": {
+      "steps": 320,
+      "reference_steps": 320,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_001__A137_M": {
+      "steps": 320,
+      "reference_steps": 320,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_002__A136_M": {
+      "steps": 312,
+      "reference_steps": 312,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_002__A185": {
+      "steps": 402,
+      "reference_steps": 402,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_003__A137": {
+      "steps": 308,
+      "reference_steps": 308,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_003__A185": {
+      "steps": 441,
+      "reference_steps": 441,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_003__A185_M": {
+      "steps": 441,
+      "reference_steps": 441,
+      "failed": false
+    },
+    "idle_right_to_spelling_idle_004__A187": {
+      "steps": 433,
+      "reference_steps": 433,
+      "failed": false
+    },
+    "idle_to_crawl_idle_looking_around_up_wave_right_hand_180_R_002__A472": {
+      "steps": 568,
+      "reference_steps": 568,
+      "failed": false
+    },
+    "idle_to_smoke_idle_R_001__A460_M": {
+      "steps": 751,
+      "reference_steps": 751,
+      "failed": false
+    },
+    "inj_right_leg_stoop_down_R_max_002__A078": {
+      "steps": 562,
+      "reference_steps": 562,
+      "failed": false
+    },
+    "inj_torso_idle_turn_360_max_002__A084_M": {
+      "steps": 695,
+      "reference_steps": 695,
+      "failed": false
+    },
+    "injured_R_leg_jog_ff_loop_270_R_001__A215": {
+      "steps": 234,
+      "reference_steps": 234,
+      "failed": false
+    },
+    "injured_R_leg_jog_ff_stop_315_R_001__A215_M": {
+      "steps": 371,
+      "reference_steps": 371,
+      "failed": false
+    },
+    "injured_R_leg_stoop_down_001__A070": {
+      "steps": 639,
+      "reference_steps": 639,
+      "failed": false
+    },
+    "injured_R_leg_walk_ff_start_315_002__A070_M": {
+      "steps": 216,
+      "reference_steps": 216,
+      "failed": false
+    },
+    "injured_torso_idle_loop_002__A215_M": {
+      "steps": 538,
+      "reference_steps": 538,
+      "failed": false
+    },
+    "injured_torso_throw_ball_R_001__A339_M": {
+      "steps": 509,
+      "reference_steps": 509,
+      "failed": false
+    },
+    "injured_torso_throw_ball_R_002__A339": {
+      "steps": 356,
+      "reference_steps": 356,
+      "failed": false
+    },
+    "injured_torso_walk_ff_stop_360_R_001__A215": {
+      "steps": 575,
+      "reference_steps": 575,
+      "failed": false
+    },
+    "itching_head_002__A038": {
+      "steps": 168,
+      "reference_steps": 168,
+      "failed": false
+    },
+    "jog_arc_cw_stop_R_slow_001__A447": {
+      "steps": 344,
+      "reference_steps": 344,
+      "failed": false
+    },
+    "jog_backward_loop_003__A038": {
+      "steps": 486,
+      "reference_steps": 486,
+      "failed": false
+    },
+    "jog_ff_loop_180_R_003__A301": {
+      "steps": 150,
+      "reference_steps": 150,
+      "failed": false
+    },
+    "jog_ff_stop_180_R_001__A249": {
+      "steps": 128,
+      "reference_steps": 128,
+      "failed": false
+    },
+    "jog_ff_stop_180_R_003__A281_M": {
+      "steps": 178,
+      "reference_steps": 178,
+      "failed": false
+    },
+    "jog_forward_start_003__A038": {
+      "steps": 313,
+      "reference_steps": 313,
+      "failed": false
+    },
+    "jog_sideway_090_stop_003__A036_M": {
+      "steps": 159,
+      "reference_steps": 159,
+      "failed": false
+    },
+    "jumping_rope_002__A141": {
+      "steps": 192,
+      "reference_steps": 192,
+      "failed": false
+    },
+    "jumping_rope_003__A187": {
+      "steps": 153,
+      "reference_steps": 153,
+      "failed": false
+    },
+    "kneeling_start_003__A187_M": {
+      "steps": 160,
+      "reference_steps": 160,
+      "failed": false
+    },
+    "ladder_jump_on_R_004__A300_M": {
+      "steps": 87,
+      "reference_steps": 247,
+      "failed": true
+    },
+    "ladder_jump_on_R_005__A300_M": {
+      "steps": 65,
+      "reference_steps": 257,
+      "failed": true
+    },
+    "ladder_slide_down_R_002__A300_M": {
+      "steps": 12,
+      "reference_steps": 350,
+      "failed": true
+    },
+    "ladder_slide_down_R_104__A301_M": {
+      "steps": 12,
+      "reference_steps": 345,
+      "failed": true
+    },
+    "ladder_slip_R_102__A301": {
+      "steps": 24,
+      "reference_steps": 207,
+      "failed": true
+    },
+    "ladder_slip_R_104__A301_M": {
+      "steps": 25,
+      "reference_steps": 194,
+      "failed": true
+    },
+    "legs_relax_003__A052_M": {
+      "steps": 276,
+      "reference_steps": 276,
+      "failed": false
+    },
+    "lift_crate_turn_270_003__A160_M": {
+      "steps": 259,
+      "reference_steps": 259,
+      "failed": false
+    },
+    "lift_crate_walk_ff_start_180_R_003__A160_M": {
+      "steps": 514,
+      "reference_steps": 514,
+      "failed": false
+    },
+    "looking_around_R_003__A097": {
+      "steps": 509,
+      "reference_steps": 509,
+      "failed": false
+    },
+    "looking_around_horizontally_001__A038": {
+      "steps": 752,
+      "reference_steps": 752,
+      "failed": false
+    },
+    "looking_around_on_ground_003__A036_M": {
+      "steps": 512,
+      "reference_steps": 512,
+      "failed": false
+    },
+    "looking_around_up_002__A038": {
+      "steps": 710,
+      "reference_steps": 710,
+      "failed": false
+    },
+    "mohak_turn_045_003__A036": {
+      "steps": 261,
+      "reference_steps": 261,
+      "failed": false
+    },
+    "neutral_dancecard_object_interact_003__A538_M": {
+      "steps": 536,
+      "reference_steps": 6557,
+      "failed": true
+    },
+    "neutral_dancecard_object_interact_004__A538": {
+      "steps": 659,
+      "reference_steps": 5999,
+      "failed": true
+    },
+    "omg_R_003__A141": {
+      "steps": 285,
+      "reference_steps": 285,
+      "failed": false
+    },
+    "pocket_searching_002__A070_M": {
+      "steps": 370,
+      "reference_steps": 370,
+      "failed": false
+    },
+    "praying_salute_R_listening_R_001__A472": {
+      "steps": 631,
+      "reference_steps": 631,
+      "failed": false
+    },
+    "reach_jump_R_003__A078_M": {
+      "steps": 135,
+      "reference_steps": 135,
+      "failed": false
+    },
+    "reach_jump_R_003__A160_M": {
+      "steps": 190,
+      "reference_steps": 190,
+      "failed": false
+    },
+    "reaching_down_R_001__A052_M": {
+      "steps": 368,
+      "reference_steps": 368,
+      "failed": false
+    },
+    "reaching_far_R_003__A097_M": {
+      "steps": 304,
+      "reference_steps": 304,
+      "failed": false
+    },
+    "reaching_up_R_003__A141": {
+      "steps": 316,
+      "reference_steps": 316,
+      "failed": false
+    },
+    "rubbing_hands_001__A097": {
+      "steps": 168,
+      "reference_steps": 168,
+      "failed": false
+    },
+    "shoulder_clap_R_002__A065_M": {
+      "steps": 116,
+      "reference_steps": 116,
+      "failed": false
+    },
+    "side_lift_360_R_002__A343": {
+      "steps": 506,
+      "reference_steps": 506,
+      "failed": false
+    },
+    "smoke_turn_walk_ff_270_start_R_001__A460_M": {
+      "steps": 403,
+      "reference_steps": 403,
+      "failed": false
+    },
+    "smoke_walk_ff_360_stop_R_002__A460": {
+      "steps": 397,
+      "reference_steps": 397,
+      "failed": false
+    },
+    "smoke_walk_ff_360_stop_R_002__A460_M": {
+      "steps": 397,
+      "reference_steps": 397,
+      "failed": false
+    },
+    "toss_baby_up_R_001__A329_M": {
+      "steps": 683,
+      "reference_steps": 683,
+      "failed": false
+    },
+    "toss_baby_up_R_002__A329_M": {
+      "steps": 556,
+      "reference_steps": 556,
+      "failed": false
+    },
+    "turn_crouch_270_002__A126": {
+      "steps": 184,
+      "reference_steps": 184,
+      "failed": false
+    },
+    "turn_lift_crate_walk_270_003__A160": {
+      "steps": 469,
+      "reference_steps": 469,
+      "failed": false
+    },
+    "turn_start_walk_135_001__A036_M": {
+      "steps": 227,
+      "reference_steps": 227,
+      "failed": false
+    },
+    "walk_fast_forward_grab_injured_L_leg_001__A008_M": {
+      "steps": 625,
+      "reference_steps": 625,
+      "failed": false
+    },
+    "walk_fast_forward_grab_normal_003__A008_M": {
+      "steps": 497,
+      "reference_steps": 497,
+      "failed": false
+    },
+    "walk_ff_loop_225_007__A065_M": {
+      "steps": 238,
+      "reference_steps": 238,
+      "failed": false
+    },
+    "walk_hands_on_back_start_R_don_t_know_no_hands_clap_forced_001__A472": {
+      "steps": 654,
+      "reference_steps": 654,
+      "failed": false
+    },
+    "walking_ff_start_270_R_scratching_head_R_salute_R_001__A472_M": {
+      "steps": 416,
+      "reference_steps": 416,
+      "failed": false
+    },
+    "welcoming_001__A185_M": {
+      "steps": 196,
+      "reference_steps": 196,
+      "failed": false
+    }
+  },
+  "panel": "TeleMimic BONES validation eval128, unfiltered",
+  "robot": "g1",
+  "drive_profile": "sonic",
+  "seed": 0,
+  "initialization": "reference_state",
+  "foot_friction": 1.0,
+  "domain_randomization": false,
+  "observation_noise": false,
+  "control_hz": 50,
+  "physics_hz": 200,
+  "failure_rule": "Pelvis height error > 0.25 m or absolute difference in the vertical component of pelvis-frame gravity direction > 0.8."
+}

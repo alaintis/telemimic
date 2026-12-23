@@ -1,0 +1,14 @@
+{
+  "iteration": 28828,
+  "train_wall_h": 1.750198773013221,
+  "n_motions": 128,
+  "initialization": "reference_state",
+  "mode": "teleop_3pt",
+  "n_failed": 10,
+  "norm_return": 0.8174826502799988,
+  "run": "g1_dual_baseline",
+  "campaign_budget_h": 2.5,
+  "gpu": "NVIDIA L40S",
+  "source_revision": "1291a104fb8d5b781219329b9d4924848c1b17ef",
+  "source_path": "g1-dual/night-2026-11-27/g1_dual_baseline/final/eval128_both_best_teleop.json"
+}

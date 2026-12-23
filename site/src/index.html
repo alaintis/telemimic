@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f6ef" />
+    <meta
+      name="description"
+      content="Live full-body teleoperation of a real Unitree G1, plus a browser simulator. TeleMimic trained its browser policy in 1.75 hours on one NVIDIA L40S GPU."
+    />
+    <title>TeleMimic · Full-body teleoperation in under 2 hours on one GPU</title>
+    <link rel="icon" href="./mark.svg?v=smpl" type="image/svg+xml" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#top">Skip to content</a>
+    <header class="site-head">
+      <div class="wrap nav">
+        <a class="wordmark" href="#top" aria-label="TeleMimic home">
+          <img src="./mark.svg?v=smpl" alt="" width="28" height="28" /><span>TeleMimic</span>
+        </a>
+        <nav aria-label="Main">
+          <details class="section-menu">
+            <summary>Explore</summary>
+            <div class="menu-links">
+              <a href="#real-g1-video">Real G1</a>
+              <a href="#policy">Policy architecture</a>
+              <a href="#comparison">TeleMimic and SONIC</a>
+              <a href="#simulator">G1 motion lab</a>
+              <a href="#training">Training losses</a>
+              <a href="#citation">Citation</a>
+            </div>
+          </details>
+          <a class="wide-link" href="#real-g1-video">Real G1</a>
+          <a class="code-link" href="https://github.com/alaintis/telemimic"><img src="./github-mark.svg" alt="" width="15" height="15" /> Code</a>
+          <a class="simulator-link" href="#simulator">Simulator</a>
+        </nav>
+      </div>
+    </header>
+    <main id="top" class="project-page">
+      <section class="hero" aria-labelledby="title">
+        <div class="wrap hero-copy">
+          <h1 id="title">Full-body teleoperation <span>in <em>under 2 hours</em> on one GPU</span></h1>
+        </div>
+      </section>
+      <section id="real-g1-video" class="section project-section project-band" aria-labelledby="real-title">
+        <div class="wrap">
+          <p class="eyebrow"><span class="line"></span> Real robot</p>
+          <h2 id="real-title">Demo on Unitree G1</h2>
+          <p class="section-intro">
+            A PICO headset, two controllers and ankle trackers capture the operator’s whole body. The policy
+            turns that motion into 29 joint targets, 50 times a second.
+          </p>
+          <div class="real-grid">
+            <figure class="lead">
+              <video controls playsinline muted loop preload="none" width="720" height="960"
+                poster="./media/g1-place.jpg" aria-label="The G1 places a cardboard box on a chair">
+                <source src="./media/g1-place.mp4" type="video/mp4" />
+              </video>
+              <figcaption>The operator’s arms guide the G1 as it places a box on a chair</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline muted loop preload="none" width="720" height="960"
+                poster="./media/g1-lift.jpg" aria-label="The G1 lifts a cardboard box off a chair">
+                <source src="./media/g1-lift.mp4" type="video/mp4" />
+              </video>
+              <figcaption>Lifting a box off a chair</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline muted loop preload="none" width="720" height="960"
+                poster="./media/g1-carry.jpg" aria-label="The G1 carries a cardboard box, turns and walks back">
+                <source src="./media/g1-carry.mp4" type="video/mp4" />
+              </video>
+              <figcaption>Carrying a box, turning and walking back</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline muted loop preload="none" width="720" height="960"
+                poster="./media/g1-squat.jpg" aria-label="The G1 squats together with its operator">
+                <source src="./media/g1-squat.mp4" type="video/mp4" />
+              </video>
+              <figcaption>Squatting with the operator</figcaption>
+            </figure>
+            <figure>
+              <video controls playsinline muted loop preload="none" width="720" height="960"
+                poster="./media/g1-arms.jpg" aria-label="The G1 mirrors its operator’s raised arms">
+                <source src="./media/g1-arms.mp4" type="video/mp4" />
+              </video>
+              <figcaption>Following the arms</figcaption>
+            </figure>
+          </div>
+          <p class="real-note">
+            Recorded on 22 December 2026 at normal speed. We blurred the background. The robot runs our
+            <a href="https://github.com/alaintis/telemimic/tree/main/policies/g1/edu-010659">G1 EDU policy, update 10,659</a>,
+            which trained for about 2.9 hours: 1.80 hours of base training and 1.13 hours of fine-tuning on
+            the G1 EDU’s motor model.
+          </p>
+        </div>
+      </section>
+      <section id="policy" class="section project-section" aria-labelledby="policy-title">
+        <div class="wrap">
+          <p class="eyebrow"><span class="line"></span> Method</p>
+          <h2 id="policy-title">Two encoders, one shared policy</h2>
+          <figure class="research-figure">
+            <a
+              class="plot diagram"
+              href="./figures/architecture.svg"
+              aria-label="Open the full-size policy architecture diagram"
+            >
+              <picture>
+                <source media="(max-width: 680px)" srcset="./figures/architecture-mobile.svg" width="1000" height="1720" />
+                <img
+                  src="./figures/architecture.svg" width="2000" height="1010"
+                  alt="Two encoders share one decoder. Full-body and three-point operator goals each pass through a normalizer and their own encoder to a 64-value latent. Either latent drives one shared policy decoder, which also reads the robot’s recent history. The decoder’s actions become joint targets for the G1. Simulated experience fills a replay buffer that fits a learned world model, and imagined 32-step rollouts through that model train both encoders and the decoder."
+                  loading="lazy"
+                />
+              </picture>
+            </a>
+            <figcaption>
+              Solid arrows show control and data collection. Dashed arrows show training inside the learned world
+              model. Try both encoders in the <a href="#simulator">motion lab</a>: Dance, Wave and Walk use the
+              full-body encoder, and Teleoperate uses the three-point encoder. The real-robot videos show a separate
+              G1 EDU policy that has only the full-body encoder.
+              <a href="./figures/architecture.pdf" download>Download diagram (PDF)</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="comparison" class="section comparison project-section project-band" aria-labelledby="comparison-title">
+        <div class="wrap">
+          <h2 id="comparison-title">TeleMimic and SONIC</h2>
+          <figure id="policy-video" class="policy-film">
+            <video controls playsinline muted loop preload="none" width="1280" height="576"
+              poster="./media/sonic-telemimic.jpg?v=pair" aria-label="SONIC and full-body TeleMimic tracking the same motions side by side">
+              <source src="./media/sonic-telemimic.mp4?v=pair" type="video/mp4" />
+            </video>
+            <figcaption>
+              <span>SONIC (left) and full-body TeleMimic (right) track the same BONES-SEED hip-hop dance, crouch walk and forward jog.</span>
+              <a href="./media/sonic-telemimic.mp4?v=pair" download>Download video</a>
+            </figcaption>
+          </figure>
+          <table aria-labelledby="comparison-title">
+            <thead>
+              <tr><th scope="col">Measure</th><th scope="col">TeleMimic (update 28,828)</th><th scope="col">SONIC (SOTA teleoperation, NVIDIA)</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Training hardware</th><td>1 NVIDIA L40S</td><td>128 NVIDIA L40 GPUs</td></tr>
+              <tr><th scope="row">Training time</th><td>1 h 45 min to the selected checkpoint</td><td>7 days</td></tr>
+              <tr><th scope="row">Failures on 129,484 filtered BONES-SEED motions</th><td>246 full-body · 284 three-point</td><td>506</td></tr>
+            </tbody>
+          </table>
+          <p>
+            We ran TeleMimic’s checkpoint at update 28,828 and SONIC’s original G1 tracker on the same flat-ground G1
+            model. Each rollout started at the first reference frame and used the policy’s own actuator gains.
+            A motion failed if the pelvis height error exceeded 25 cm or the vertical component of gravity
+            in the pelvis frame differed from the reference by more than 0.8.
+          </p>
+          <p>
+            The independent BONES-SEED reconstruction retained 129,491 clips. Seven lacked paired human reference data.
+            The benchmark covers all 129,484 remaining clips across the training, validation and test splits.
+            <a href="https://github.com/CuboiLeo/SuperMimic-Reproduced/blob/3602aed6a397b3202ac052d688d47300f443a3ea/scripts/data/filter_bones_seed.py">Filter implementation</a>
+          </p>
+          <p>
+            SuperMimic’s authors reported 179 SONIC failures on their 129,514 filtered training motions.
+            <a href="https://arxiv.org/pdf/2610.28480#page=18">Published benchmark, Table A.8</a>
+          </p>
+          <p>
+            On a shared panel of <strong>28 flat-ground motions</strong>, TeleMimic’s full-body and
+            three-point actors and SONIC’s G1 tracker each completed all 28. Each rollout began at the
+            first reference frame and used the same pelvis height and tilt failure thresholds. TeleMimic
+            received human or three-point targets, and SONIC received the retargeted G1 motion.
+          </p>
+          <p class="comparison-links">
+            <a href="./flat-ground-evaluation.json">28-clip flat-ground results</a>
+            <a href="./robot/full-bones.json">Full benchmark results and protocol</a>
+            <a href="./robot/full-bones-clips.csv.gz" download>Per-motion results (CSV.gz)</a>
+            <a href="https://supermimic.github.io/">SuperMimic’s SONIC benchmark</a>
+            <a href="./robot/actor.onnx" download>Download TeleMimic actor ↓</a>
+          </p>
+        </div>
+      </section>
+      <section id="simulator" class="lab project-section" aria-labelledby="sim-title">
+        <div class="wrap">
+          <div class="sim-head">
+            <h2 id="sim-title">G1 motion lab</h2>
+            <span class="eyebrow">MuJoCo simulation</span>
+          </div>
+          <div class="motion-picker" role="group" aria-label="Motion source">
+            <button data-motion="manual" aria-pressed="true">Teleoperate</button>
+            <span>SMPL replays</span>
+            <button data-motion="dance" aria-pressed="false">Dance</button>
+            <button data-motion="wave" aria-pressed="false">Wave</button>
+            <button data-motion="walk" aria-pressed="false">Walk</button>
+          </div>
+          <div class="console">
+            <div
+              class="stage"
+              id="stage"
+              tabindex="0"
+              aria-label="G1 simulation viewport. Drag to orbit after launch."
+            >
+              <img
+                id="preview"
+                class="preview"
+                src="./media/playground.jpg"
+                alt="Unitree G1 standing in the simulation arena"
+              />
+              <canvas id="canvas" hidden aria-label="Live three-dimensional robot view"></canvas>
+              <div id="reference-panel" class="reference-panel" hidden>
+                <span>Human reference</span
+                ><canvas
+                  id="reference"
+                  width="174"
+                  height="190"
+                  aria-label="Human motion capture in the SMPL joint layout"
+                ></canvas>
+              </div>
+              <div class="view-label"><i></i><span id="status" role="status">Preview</span></div>
+              <div class="readout" id="readout" hidden>
+                <span id="clock">0.0 s</span> &nbsp; / &nbsp; <span id="distance">0.00 m</span>
+              </div>
+            </div>
+            <aside class="controls" aria-label="Simulation controls">
+              <div class="control-title">
+                <span class="eyebrow">Operator controls</span>
+                <h3 id="control-heading">Drive the G1</h3>
+              </div>
+              <p id="guide">Start the simulator, then hold a key or press and hold a control below.</p>
+              <div class="control-group">
+                <span class="label">Move &amp; turn</span>
+                <div class="key-grid">
+                  <button data-key="q" aria-label="Turn left (Q)" disabled><b>↶</b><kbd>Q</kbd></button>
+                  <button data-key="w" aria-label="Walk forward (W)" disabled><b>↑</b><kbd>W</kbd></button>
+                  <button data-key="e" aria-label="Turn right (E)" disabled><b>↷</b><kbd>E</kbd></button>
+                  <button data-key="a" aria-label="Strafe left (A)" disabled><b>←</b><kbd>A</kbd></button>
+                  <button data-key="s" aria-label="Walk backward (S)" disabled><b>↓</b><kbd>S</kbd></button>
+                  <button data-key="d" aria-label="Strafe right (D)" disabled><b>→</b><kbd>D</kbd></button>
+                </div>
+              </div>
+              <div class="control-group">
+                <span class="label">Reach</span>
+                <div class="reaches">
+                  <button data-key="z" aria-label="Reach with left arm (Z)" disabled>
+                    Left arm <kbd>Z</kbd>
+                  </button>
+                  <button data-key="x" aria-label="Reach with right arm (X)" disabled>
+                    Right arm <kbd>X</kbd>
+                  </button>
+                </div>
+              </div>
+              <div id="clip-info" hidden>
+                <p>
+                  The skeleton shows the captured human pose. The G1 follows it using the SMPL encoder and the
+                  same action decoder as teleoperation.
+                </p>
+                <p><a href="./motions/README.md">Motion capture sources ↗</a></p>
+              </div>
+              <div class="actions">
+                <button id="run" class="primary">▶ &nbsp; Start simulator</button
+                ><button id="reset" disabled aria-label="Reset simulation" title="Reset simulation">↺</button>
+              </div>
+              <button id="camera" class="camera" disabled>Change camera angle</button>
+            </aside>
+          </div>
+          <p class="stage-note" id="notice" aria-live="polite">
+            The physics and policy run locally in your browser. Starting the lab downloads about 90 MB before
+            compression.
+          </p>
+        </div>
+      </section>
+      <section id="training" class="section project-section project-band" aria-labelledby="training-title">
+        <div class="wrap">
+          <h2 id="training-title">Training losses</h2>
+          <figure class="research-figure">
+            <a
+              class="plot"
+              href="./figures/training-losses.svg"
+              aria-label="Open the full-size training loss curves"
+            >
+              <img
+                src="./figures/training-losses.svg" width="7056" height="4212"
+                alt="World-model, policy and critic training losses by recorded training time for the dual-encoder G1 baseline. A dashed line marks update 28,828 at 1.75 hours."
+                loading="lazy"
+              />
+            </a>
+            <figcaption>
+              All 697 logged samples from one L40S run, one every 50 updates. The policy loss is the negative
+              imagined return objective. The darker
+              line shows an 11-sample trailing median. The world-model and critic panels use logarithmic loss
+              axes.
+              <a href="./figures/training-losses.pdf" download>Download curves (PDF)</a> ·
+              <a href="./figures/training-losses.csv" download>Source data (CSV)</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="citation" class="section project-section" aria-labelledby="citation-title">
+        <div class="wrap">
+          <h2 id="citation-title">Cite TeleMimic</h2>
+          <pre><code id="bibtex"><!-- repository-bibtex --></code></pre>
+          <div class="citation-actions">
+            <button id="copy-bibtex" type="button" hidden>Copy BibTeX</button>
+            <a href="./telemimic.bib" download>Download .bib</a>
+            <span id="copy-status" role="status"></span>
+          </div>
+          <div class="citation-notes">
+            <h3 id="acknowledgements">Acknowledgements</h3>
+            <p>
+              We thank <a href="https://github.com/TristanGabl">Tristan Gabl</a> and
+              <a href="https://github.com/benedict-armstrong">Benedict Armstrong</a> for their contributions to TeleMimic,
+              and the <a href="https://github.com/ETHRoboticsClub">ETH Robotics Club (ETHRC)</a> for the infrastructure.
+            </p>
+            <p>
+              Please also cite <a href="https://github.com/Huy-Quang-Dao/instantTrack">InstantTrack</a>,
+              <a href="https://supervisualmimic.github.io/">SuperVisualMimic</a>,
+              <a href="https://supermimic.github.io/">SuperMimic</a>,
+              <a href="https://scripter36.github.io/projects/instantmimic/">InstantMimic</a>,
+              <a href="https://github.com/mujocolab/mjlab">mjlab</a> and
+              <a href="https://github.com/ubisoft/ubisoft-laforge-animation-dataset">LAFAN1</a>.
+            </p>
+            <p>
+              TeleMimic is independent work, not affiliated with or endorsed by the SuperMimic authors.
+              Project-page layout inspired by <a href="https://huy-quang-dao.github.io/instantTrack/#top">InstantTrack</a> and <a href="https://supermimic.github.io/">SuperMimic</a>.
+            </p>
+            <p>
+              Videos showing motions derived from <a href="https://huggingface.co/datasets/bones-studio/seed">BONES-SEED</a>
+              are for non-commercial research and illustration only.
+              The Dance, Wave and Walk replays use <a href="./motions/README.md">CMU motion capture</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <strong>TeleMimic</strong
+        ><span
+          >Built on <a href="https://github.com/Huy-Quang-Dao/instantTrack">InstantTrack</a> and
+          <a href="https://supermimic.github.io/">SuperMimic</a>.</span
+        ><a href="./credits.html">Credits &amp; licenses ↗</a>
+      </div>
+    </footer>
+    <script type="module" src="./app.js"></script>
+    <script type="module" src="./project.js"></script>
+  </body>
+</html>

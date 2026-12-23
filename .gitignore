@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+motions/
+runs/
+checkpoints/
+.env
+MUJOCO_LOG.TXT
+
+site/node_modules/
+site/dist/
+site/.cache/
+
+!site/public/motions/

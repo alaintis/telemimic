@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- SMPL reference pose from the wave replay, frame 333. -->
+  <rect width="32" height="32" rx="7" fill="#24483f"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12.7 8.3 L9.4 7.5 L6.8 4.8 M15.2 15.0 L13.3 22.1 L11.3 27.3 L11.3 28.7" stroke="#9ac6ac" stroke-width="2.6"/>
+    <path d="M19.0 9.3 L22.7 11.0 L25.2 9.2 M15.2 15.0 L17.3 22.2 L18.4 28.4 L18.8 29.0" stroke="#e2f5b9" stroke-width="2.8"/>
+    <path d="M19.0 9.3 L15.7 7.5 L12.7 8.3 M15.7 7.5 L15.6 10.1 L15.2 15.0" stroke="#e2f5b9" stroke-width="3.3"/>
+  </g>
+  <circle cx="16.0" cy="4.1" r="2.4" fill="#f3f8d9"/>
+</svg>

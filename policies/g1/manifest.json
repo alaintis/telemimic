@@ -1,0 +1,39 @@
+{
+  "robot": "Unitree G1 29-DoF",
+  "update": 41952,
+  "control_hz": 50,
+  "inputs": {
+    "obs_history": [
+      1,
+      10,
+      99
+    ],
+    "human_goal": [
+      1,
+      390
+    ]
+  },
+  "output": {
+    "actions": [
+      1,
+      29
+    ]
+  },
+  "sha256": {
+    "policies/g1/actor.onnx": "82a703353725213101e7ca39b87590a4a7e7610d9112caf5a4eae7f8c6395aca",
+    "data/g1_description/g1_29dof_rev_1_0.urdf": "824ce02c2c1e489aa8dece47a10fe02d1872289c0e6d01ba51abd291e66b7b2c",
+    "data/g1_description/g1_29dof.xml": "f599416f2d4d5f724f34278baccb6630166e28191be5f4b221af05cbf7e86245"
+  },
+  "training_checkpoint": {
+    "repo": "ETHRC/instanttrack-smpl-checkpoints",
+    "revision": "e912d00eea79904befaedf65f46513267f39df94",
+    "path": "finished/2026-11-16/g1/best.pt",
+    "sha256": "0df68335522dbed0ad27cf8e024979bf1e70d46c717ab7ad0a611dcc4d58c4ad"
+  },
+  "training_source": {
+    "commit": "df30c8a994bfc726440bf7fbe31393680815a35e",
+    "worker_commit": "bb27f3cd7309b118829db774376e6a5173f9b01f",
+    "source_archive_sha256": "ec9c9c35017900141355ab6dc0058138891694f99efdaddfbc917fad5d7131bf",
+    "robot_asset_archive_sha256": "89f6db5a871d9e0eb8aab00720eddfe8f53fcb0c627377277ab141d09308fd42"
+  }
+}

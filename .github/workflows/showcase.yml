@@ -1,0 +1,54 @@
+name: Publish TeleMimic showcase
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'policies/g1/teleop-3pt/**'
+      - 'data/g1_description/**'
+      - '.github/workflows/showcase.yml'
+      - 'LICENSE'
+      - 'telemimic.bib'
+      - 'THIRD_PARTY_NOTICES.md'
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci && npm run build
+        working-directory: site
+      - name: Exercise the browser policy
+        working-directory: site
+        run: |
+          npx playwright install --with-deps --only-shell chromium
+          npm start &
+          npm test
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: pages
+        uses: actions/deploy-pages@v4
